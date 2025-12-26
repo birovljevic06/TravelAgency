@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>
+      ConeTravel | Kontakt – Turistička agencija i informacije o putovanjima
+    </title>
+
+    <meta
+      name="description"
+      content="Kontaktirajte ConeTravel turističku agenciju za informacije o putovanjima, destinacijama i rezervacijama. Nalazimo se u Beogradu – Vračar."
+    />
+
+    <meta
+      name="keywords"
+      content="ConeTravel kontakt, turistička agencija Beograd, kontakt forma, putovanja, rezervacije, Vračar, školski projekat"
+    />
+
+    <meta name="author" content="Nenad Birovljević" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="Serbian" />
+    <meta name="distribution" content="global" />
+    <meta name="rating" content="general" />
+
+    <meta property="og:title" content="ConeTravel | Kontaktirajte nas" />
+    <meta
+      property="og:description"
+      content="Imate pitanje u vezi putovanja ili destinacija? Kontaktirajte ConeTravel turističku agenciju."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="sr_RS" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" href="../favicon.ico" type="image/x-icon" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="../style/style.css" />
+  </head>
+
+  <body>
+    <main>
+      <section class="hero hero-half contact-hero">
+        <header class="header">
+          <a href="../index.html" class="logo">
+            <i class="fa-solid fa-plane-departure"></i>
+            <span>ConeTravel</span>
+          </a>
+
+          <nav class="nav">
+            <ul class="nav-list">
+              <li><a href="../index.html">Početna</a></li>
+              <li><a href="about.html">O nama</a></li>
+              <li><a href="destinations.html">Destinacije</a></li>
+              <li><a href="galery.html">Galerija</a></li>
+              <li><a href="contact.html" class="active">Kontakt</a></li>
+              <li><a href="author.html">O autoru</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+          <h1>Kontakt</h1>
+          <p>Pišite nam – rado ćemo vam odgovoriti u najkraćem roku</p>
+        </div>
+      </section>
+
+      <section class="contact-section">
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <h2>Kontakt informacije</h2>
+            <p>
+              Imate pitanje u vezi putovanja, destinacija ili ponuda? Slobodno
+              nas kontaktirajte putem forme ili nas posetite.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Vračar, Beograd, Srbija</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span>info@conetravel.rs</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                <span>+381 64 123 456</span>
+              </li>
+            </ul>
+
+            <div class="contact-map">
+              <iframe
+                title="Lokacija ConeTravel agencije – Vračar, Beograd"
+                src="https://www.google.com/maps?q=Hram%20Svetog%20Save,%20Beograd&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h2>Pošaljite poruku</h2>
+
+            <form action="#" method="post">
+              <div class="form-group">
+                <label for="fullName">Ime i prezime</label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="Unesite vaše ime i prezime"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email adresa</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="primer@email.com"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Telefon</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+381 64 123 456"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="topic">Tema poruke</label>
+                <select id="topic" name="topic" required>
+                  <option value="">-- Izaberite temu --</option>
+                  <option value="rezervacija">Rezervacija putovanja</option>
+                  <option value="destinacije">
+                    Informacije o destinacijama
+                  </option>
+                  <option value="saradnja">Poslovna saradnja</option>
+                  <option value="ostalo">Ostalo</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <p class="form-label">Kako ste čuli za nas?</p>
+
+                <label for="internet">
+                  <input
+                    type="radio"
+                    id="internet"
+                    name="source"
+                    value="internet"
+                    required
+                  />
+                  Internet
+                </label>
+
+                <label for="preporuka">
+                  <input
+                    type="radio"
+                    id="preporuka"
+                    name="source"
+                    value="preporuka"
+                  />
+                  Preporuka prijatelja
+                </label>
+
+                <label for="drustvene-mreze">
+                  <input
+                    type="radio"
+                    id="drustvene-mreze"
+                    name="source"
+                    value="drustvene-mreze"
+                  />
+                  Društvene mreže
+                </label>
+              </div>
+
+              <div class="form-group">
+                <label for="newsletter" class="checkbox-label">
+                  <input
+                    type="checkbox"
+                    id="newsletter"
+                    name="newsletter"
+                    value="yes"
+                  />
+                  Želim da primam obaveštenja i ponude putem emaila
+                </label>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Vaša poruka</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Napišite vašu poruku ovde..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit">Pošalji poruku</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-top">
+          <ul class="footer-links">
+            <li><a href="../index.html">Početna</a></li>
+            <li><a href="about.html">O nama</a></li>
+            <li><a href="destinations.html">Destinacije</a></li>
+            <li><a href="gallery.html">Galerija</a></li>
+            <li><a href="contact.html" class="active">Kontakt</a></li>
+            <li><a href="author.html">O autoru</a></li>
+          </ul>
+
+          <div class="footer-socials">
+            <a
+              href="https://www.facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a
+              href="https://www.instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+
+            <a
+              href="https://www.twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2025 ConeTravel. Sva prava zadržana.</p>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
